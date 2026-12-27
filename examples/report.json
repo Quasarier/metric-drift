@@ -1,0 +1,31 @@
+{
+  "left": "1800",
+  "right": "3050",
+  "delta": "1250",
+  "totals_equal": false,
+  "breakdown": {
+    "increases": "1250",
+    "decreases": "0",
+    "changes": [
+      {
+        "id": "001",
+        "reason": "row_count_changed",
+        "left_rows": 1,
+        "right_rows": 2,
+        "left": "1200",
+        "right": "2000",
+        "delta": "800"
+      },
+      {
+        "id": "002",
+        "reason": "right_only",
+        "left_rows": 0,
+        "right_rows": 1,
+        "left": "0",
+        "right": "450",
+        "delta": "450"
+      }
+    ],
+    "keys_compared": 4
+  }
+}
