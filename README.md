@@ -1,5 +1,11 @@
 # metric-drift
 
+[![Tests](https://github.com/Quasarier/metric-drift/actions/workflows/test.yml/badge.svg)](https://github.com/Quasarier/metric-drift/actions/workflows/test.yml)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-SKILL.md-275D51)
+![Codex](https://img.shields.io/badge/Codex-output_checked-285D88)
+![Copilot](https://img.shields.io/badge/Copilot-skill_loaded-285D88)
+![MIT](https://img.shields.io/badge/license-MIT-5A4678)
+
 Two dashboards disagree about January revenue. Which orders explain the gap, and which SQL clauses changed their contributions?
 
 This Codex skill compares SQL definitions and uses a Python helper to check the numbers on a read-only SQLite snapshot. The helper runs independently with Python 3.11+ and the standard library.
@@ -34,15 +40,30 @@ Try a second comparison with identical totals. The right side drops order 002 an
 python scripts/drift.py sample.db examples/all_statuses.sql examples/inclusive.sql --left-rows examples/all_statuses_rows.sql --right-rows examples/inclusive_rows.sql
 ```
 
-## Install for Codex
+## Install
 
-Clone into your personal skills folder and start a fresh session.
+Run this from a project root with Git, Node.js 22+ and npm. It copies this skill into the project. Remove agent names you do not use. Review existing same-name folders before updating.
 
 ```sh
-git clone https://github.com/Quasarier/metric-drift.git ~/.agents/skills/metric-drift
+npx --yes skills@1.12.2 add Quasarier/agent-skills --skill metric-drift --agent codex claude-code github-copilot opencode --copy -y
 ```
 
-Try “Use $metric-drift to explain the gap between paid.sql and mixed.sql on sample.db. Show the orders involved and verify each suspected SQL change.”
+For manual installation, copy the whole skill folder into the parent directory below. Start a new session in the project.
+
+| Agent | Project directory | How to use |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | Type `$` and choose the skill. |
+| Claude Code | `.claude/skills/` | Enter `/metric-drift` followed by the task. |
+| GitHub Copilot CLI | `.agents/skills/` | Check `copilot skill list` and request the skill by name. |
+| OpenCode | `.agents/skills/` | Ask the agent to load the skill by name. |
+
+## Demo
+
+From the skill directory, ask “Explain the revenue gap in the paid and mixed queries.”
+
+**Sample result** · Order 001 adds 800 cents and 002 adds 450.
+
+[View all six skills and compatibility details](https://github.com/Quasarier/agent-skills#compatibility)
 
 ## Input and output
 
