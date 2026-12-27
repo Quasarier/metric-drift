@@ -1,6 +1,6 @@
 ---
 name: metric-drift
-description: Explain why two SQL queries disagree on a KPI such as revenue or order count. Compare filters, joins, grain and NULL handling, and reconcile additive differences by entity on a SQLite snapshot.
+description: Investigate why two SQL queries report different KPI totals. Check join duplication, filters, date boundaries and NULL handling, then reconcile differences by ID in SQLite.
 ---
 
 Identify both queries, metric definition, snapshot, units, time zone and expected grain. Preserve each original query. If intent is unclear, explain both interpretations without choosing a winner.

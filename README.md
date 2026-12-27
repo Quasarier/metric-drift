@@ -7,6 +7,8 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-demo_passed-267054)
 ![MIT](https://img.shields.io/badge/license-MIT-5A4678)
 
+Investigate why two SQL queries report different KPI totals. Check join duplication, filters, date boundaries and NULL handling, then reconcile differences by ID in SQLite. [View metric-drift on skills.sh](https://skills.sh/quasarier/agent-skills/metric-drift)
+
 Two dashboards disagree about January revenue. Which orders explain the gap, and which SQL clauses changed their contributions?
 
 This Codex skill compares SQL definitions and uses a Python helper to check the numbers on a read-only SQLite snapshot. The helper runs independently with Python 3.11+ and the standard library.
